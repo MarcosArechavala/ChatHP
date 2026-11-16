@@ -1,0 +1,163 @@
+<!-- PANTALLA 1: LOGIN DE PUESTO DE TRABAJO -->
+<div *ngIf="!conectado()" class="min-h-screen bg-slate-100 flex items-center justify-center p-4">
+  <div class="bg-white max-w-md w-full rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+    <div class="bg-sky-600 p-6 text-white text-center">
+      <div class="text-4xl mb-2">🏥</div>
+      <h1 class="text-xl font-bold">Hospital Pediátrico</h1>
+      <p class="text-sky-100 text-sm">Comunicación Interservicios en Tiempo Real</p>
+    </div>
+
+    <div class="p-6 space-y-5">
+      <div>
+        <label class="block text-sm font-semibold text-slate-700 mb-1">
+          ¿En qué servicio está esta PC?
+        </label>
+        <select [ngModel]="miServicio()" (ngModelChange)="miServicio.set($event)"
+                class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-500 bg-slate-50">
+          <option *ngFor="let s of servicios" [value]="s.codigo">
+            {{ s.icono }} {{ s.nombre }} ({{ s.codigo }})
+          </option>
+        </select>
+      </div>
+
+      <div>
+        <label class="block text-sm font-semibold text-slate-700 mb-1">
+          Profesional / Usuario activo
+        </label>
+        <input type="text" [ngModel]="miUsuario()" (ngModelChange)="miUsuario.set($event)" placeholder="Ej: Dra. Martínez (MP 4455)"
+               class="w-full rounded-lg border border-slate-300 px-3 py-2 text-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+      </div>
+
+      <button (click)="conectarAlServicio()" 
+              class="w-full bg-sky-600 hover:bg-sky-700 text-white font-semibold py-3 rounded-lg shadow transition duration-150 cursor-pointer">
+        Ingresar al Canal del Servicio
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- PANTALLA 2: APLICACIÓN DE CHAT (LAYOUT PRINCIPAL) -->
+<div *ngIf="conectado()" class="h-screen flex overflow-hidden bg-slate-50">
+
+  <!-- BARRA LATERAL IZQUIERDA (SERVICIOS) -->
+  <aside class="w-80 bg-slate-900 text-slate-100 flex flex-col">
+    <div class="p-4 border-b border-slate-800 flex items-center gap-3">
+      <span class="text-2xl">🏥</span>
+      <div>
+        <h2 class="font-bold text-sm leading-tight">Red Interna Pediátrica</h2>
+        <span class="inline-flex items-center gap-1.5 text-xs text-emerald-400">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> En línea (SignalR)
+        </span>
+      </div>
+    </div>
+
+    <div class="p-4 bg-slate-800/60 border-b border-slate-800">
+      <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Mi Puesto Actual</p>
+      <p class="font-bold text-sky-400 truncate mt-0.5">{{ obtenerNombreServicio(miServicio()) }}</p>
+      <p class="text-xs text-slate-300 truncate">👤 {{ miUsuario() }}</p>
+    </div>
+
+    <div class="flex-1 overflow-y-auto p-3 space-y-1">
+      <p class="px-2 py-1 text-xs font-semibold text-slate-400 uppercase tracking-wider">
+        Canales de Servicios
+      </p>
+
+      <ng-container *ngFor="let s of servicios">
+        <button *ngIf="s.codigo !== miServicio()"
+                (click)="seleccionarDestino(s.codigo)"
+                [ngClass]="servicioDestino() === s.codigo ? 'bg-sky-600 text-white shadow-md' : 'text-slate-300 hover:bg-slate-800'"
+                class="w-full flex items-center justify-between px-3 py-3 rounded-xl text-left transition cursor-pointer">
+          <div class="flex items-center gap-3 truncate">
+            <span class="text-xl">{{ s.icono }}</span>
+            <div class="truncate">
+              <p class="font-medium text-sm truncate">{{ s.nombre }}</p>
+              <p class="text-xs opacity-75">Sector: {{ s.codigo }}</p>
+            </div>
+          </div>
+        </button>
+      </ng-container>
+    </div>
+  </aside>
+
+  <!-- PANEL DERECHO: CONVERSACIÓN ACTIVA -->
+  <main class="flex-1 flex flex-col">
+    
+    <header class="h-16 bg-white border-b border-slate-200 px-6 flex items-center justify-between shadow-xs">
+      <div>
+        <h3 class="font-bold text-slate-800 text-lg">
+          Comunicación con: <span class="text-sky-600">{{ obtenerNombreServicio(servicioDestino()) }}</span>
+        </h3>
+        <p class="text-xs text-slate-500">Los mensajes enviados aquí serán vistos por todo el personal activo en {{ servicioDestino() }}</p>
+      </div>
+      <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold border border-slate-200">
+        Canal #{{ servicioDestino() }}
+      </span>
+    </header>
+
+    <!-- Área de Mensajes -->
+    <section class="flex-1 overflow-y-auto p-6 space-y-4 bg-slate-100/70">
+      
+      <div *ngIf="mensajesDeEstaCharla().length === 0" class="h-full flex flex-col items-center justify-center text-slate-400">
+        <div class="text-5xl mb-2">💬</div>
+        <p class="font-medium">No hay mensajes recientes con {{ obtenerNombreServicio(servicioDestino()) }}</p>
+        <p class="text-xs">Escribe abajo para iniciar la coordinación entre servicios.</p>
+      </div>
+
+      <div *ngFor="let m of mensajesDeEstaCharla()" 
+           class="flex flex-col"
+           [ngClass]="m.servicioOrigen === miServicio() ? 'items-end' : 'items-start'">
+        
+        <div class="max-w-lg rounded-2xl px-4 py-3 shadow-xs border transition"
+             [ngClass]="{
+               'bg-red-50 border-red-400 text-red-950 ring-2 ring-red-300': m.esUrgente,
+               'bg-sky-600 text-white border-sky-700': !m.esUrgente && m.servicioOrigen === miServicio(),
+               'bg-white text-slate-800 border-slate-200': !m.esUrgente && m.servicioOrigen !== miServicio()
+             }">
+          
+          <div class="flex items-center gap-2 text-xs mb-1"
+               [ngClass]="(!m.esUrgente && m.servicioOrigen === miServicio()) ? 'text-sky-100' : 'text-slate-500'">
+            <span class="font-bold">[{{ m.servicioOrigen }}] {{ m.usuario }}</span>
+            <span>•</span>
+            <span>{{ m.fecha | date:'HH:mm' }} hs</span>
+            <span *ngIf="m.esUrgente" 
+                  class="ml-auto bg-red-600 text-white px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider animate-pulse">
+              🚨 Prioridad Alta
+            </span>
+          </div>
+
+          <p class="text-sm leading-relaxed break-words">{{ m.texto }}</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Barra Inferior para Escribir -->
+    <footer class="bg-white border-t border-slate-200 p-4">
+      <div class="flex items-center gap-3">
+        
+        <label class="flex items-center gap-2 px-3 py-2.5 rounded-xl border cursor-pointer select-none transition text-sm font-semibold"
+               [ngClass]="esUrgente() ? 'bg-red-600 text-white border-red-700 shadow-xs' : 'bg-slate-50 text-slate-600 border-slate-300 hover:bg-slate-100'">
+          <input type="checkbox" [ngModel]="esUrgente()" (ngModelChange)="esUrgente.set($event)" class="hidden" />
+          <span>🚨</span>
+          <span>Urgente</span>
+        </label>
+
+        <input type="text" 
+               [ngModel]="textoMensaje()" 
+               (ngModelChange)="textoMensaje.set($event)"
+               (keyup.enter)="enviar()"
+               [placeholder]="esUrgente() ? 'Escribe el mensaje de ALTA PRIORIDAD para ' + servicioDestino() + '...' : 'Escribe un mensaje para ' + obtenerNombreServicio(servicioDestino()) + '...'"
+               [ngClass]="esUrgente() ? 'border-red-400 focus:ring-red-500 bg-red-50/30' : 'border-slate-300 focus:ring-sky-500'"
+               class="flex-1 rounded-xl border px-4 py-2.5 text-sm text-slate-800 focus:outline-none focus:ring-2" />
+
+        <button (click)="enviar()"
+                [ngClass]="esUrgente() ? 'bg-red-600 hover:bg-red-700' : 'bg-sky-600 hover:bg-sky-700'"
+                class="px-6 py-2.5 rounded-xl text-white font-semibold text-sm shadow-xs transition cursor-pointer">
+          Enviar
+        </button>
+
+      </div>
+    </footer>
+
+  </main>
+</div>
