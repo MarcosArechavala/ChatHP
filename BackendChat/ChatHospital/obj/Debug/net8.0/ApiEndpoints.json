@@ -16,6 +16,16 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "MensajesController",
+    "Method": "ObtenerMiIdentidad",
+    "RelativePath": "api/Mensajes/mi-identidad",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ChatHospital.Controllers.WeatherForecastController",
     "Method": "Get",
     "RelativePath": "WeatherForecast",

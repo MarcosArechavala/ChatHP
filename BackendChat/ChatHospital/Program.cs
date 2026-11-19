@@ -1,7 +1,14 @@
+using Microsoft.AspNetCore.Authentication.Negotiate;
+
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 builder.Services.AddSignalR(); // 1. Agregamos SignalR
+
+
+builder.Services.AddAuthentication(NegotiateDefaults.AuthenticationScheme)
+    .AddNegotiate();
+builder.Services.AddAuthorization();
 
 // 2. Configuramos CORS para que Angular pueda conectarse
 builder.Services.AddCors(options =>

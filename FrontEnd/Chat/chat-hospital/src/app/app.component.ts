@@ -1,4 +1,4 @@
-import { Component, signal, computed } from '@angular/core';
+import { Component, signal, computed, effect, ElementRef, ViewChild } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { ChatService } from './services/chat';
@@ -11,6 +11,8 @@ import { ChatService } from './services/chat';
   styleUrl: './app.css'
 })
 export class AppComponent {
+  @ViewChild('contenedorMensajes') private contenedorMensajes!: ElementRef;
+
   servicios = [
     { codigo: 'GUARDIA', nombre: 'Guardia Pediátrica', icono: '🚑' },
     { codigo: 'LAB', nombre: 'Laboratorio Central', icono: '🔬' },
@@ -18,38 +20,85 @@ export class AppComponent {
     { codigo: 'FARM', nombre: 'Farmacia Interna', icono: '💊' }
   ];
 
-  // Convertimos los estados a Signals para que Angular reaccione en 0ms sin tocar la pantalla
   miServicio = signal<string>('GUARDIA');
-  servicioDestino = signal<string>('LAB');
-  miUsuario = signal<string>('Dr. Gómez');
+  conectado = signal<boolean>(false);
   
+  // Estado para saber con quién hablamos ahora
+  tipoDestino = signal<'SERVICIO' | 'PRIVADO'>('SERVICIO');
+  servicioDestino = signal<string>('LAB');
+  usuarioDestinoPrivado = signal<string>('');
+
   textoMensaje = signal<string>('');
   esUrgente = signal<boolean>(false);
-  conectado = signal<boolean>(false);
+  nuevoContactoPrivado = signal<string>('');
 
-  // computed() recalcula la pantalla instantáneamente tanto al enviar como al recibir
-  mensajesDeEstaCharla = computed(() => {
-    const origen = this.miServicio();
-    const destino = this.servicioDestino();
-    
-    return this.chatService.mensajes().filter(m => 
-      (m.servicioOrigen === origen && m.servicioDestino === destino) ||
-      (m.servicioOrigen === destino && m.servicioDestino === origen)
-    );
+  // Lista de colegas con los que tengo chats privados activos
+  contactosPrivados = computed(() => {
+    const miUsuario = this.chatService.miIdentidadWindows();
+    const mensajes = this.chatService.mensajes();
+    const contactos = new Set<string>();
+
+    mensajes.forEach(m => {
+      if (m.usuarioDestino) {
+        if (m.usuario === miUsuario) contactos.add(m.usuarioDestino);
+        if (m.usuarioDestino === miUsuario) contactos.add(m.usuario);
+      }
+    });
+    return Array.from(contactos);
   });
 
-  constructor(public chatService: ChatService) {}
+  mensajesDeEstaCharla = computed(() => {
+    const origen = this.miServicio();
+    const miUser = this.chatService.miIdentidadWindows();
+
+    if (this.tipoDestino() === 'SERVICIO') {
+      const dest = this.servicioDestino();
+      return this.chatService.mensajes().filter(m => 
+        !m.usuarioDestino && // Solo mensajes públicos de servicio
+        ((m.servicioOrigen === origen && m.servicioDestino === dest) ||
+         (m.servicioOrigen === dest && m.servicioDestino === origen))
+      );
+    } else {
+      // Filtro para chat PRIVADO
+      const colega = this.usuarioDestinoPrivado();
+      return this.chatService.mensajes().filter(m => 
+        m.usuarioDestino && 
+        ((m.usuario === miUser && m.usuarioDestino === colega) ||
+         (m.usuario === colega && m.usuarioDestino === miUser))
+      );
+    }
+  });
+
+  constructor(public chatService: ChatService) {
+    effect(() => {
+      const msgs = this.mensajesDeEstaCharla();
+      if (msgs.length > 0) {
+        setTimeout(() => this.scrollHaciaAbajo(), 50);
+      }
+    });
+  }
 
   conectarAlServicio() {
-    const otro = this.servicios.find(s => s.codigo !== this.miServicio());
-    if (otro) this.servicioDestino.set(otro.codigo);
-
     this.chatService.iniciarConexion(this.miServicio());
     this.conectado.set(true);
   }
 
-  seleccionarDestino(codigo: string) {
+  seleccionarServicio(codigo: string) {
+    this.tipoDestino.set('SERVICIO');
     this.servicioDestino.set(codigo);
+  }
+
+  seleccionarPrivado(usuarioColega: string) {
+    this.tipoDestino.set('PRIVADO');
+    this.usuarioDestinoPrivado.set(usuarioColega);
+  }
+
+  iniciarNuevoChatPrivado() {
+    const nuevo = this.nuevoContactoPrivado().trim();
+    if (nuevo) {
+      this.seleccionarPrivado(nuevo);
+      this.nuevoContactoPrivado.set('');
+    }
   }
 
   obtenerNombreServicio(codigo: string): string {
@@ -60,16 +109,28 @@ export class AppComponent {
     const texto = this.textoMensaje().trim();
     if (!texto) return;
 
+    const destPrivado = this.tipoDestino() === 'PRIVADO' ? this.usuarioDestinoPrivado() : null;
+
     this.chatService.enviarMensaje(
       this.miServicio(),
       this.servicioDestino(),
-      this.miUsuario(),
+      destPrivado,
       texto,
       this.esUrgente()
     );
 
-    // Al usar .set(), Angular limpia el input y redibuja la pantalla en el acto
     this.textoMensaje.set('');
     this.esUrgente.set(false);
+  }
+
+  confirmarUrgencia(mensaje: any) {
+    this.chatService.confirmarRecepcion(mensaje.id, mensaje.servicioOrigen, mensaje.servicioDestino);
+  }
+
+  private scrollHaciaAbajo() {
+    if (this.contenedorMensajes) {
+      const el = this.contenedorMensajes.nativeElement;
+      el.scrollTop = el.scrollHeight;
+    }
   }
 }

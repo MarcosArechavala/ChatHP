@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChatHospital")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5e79263a441d7641803b332a8ce8906a81b97214")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+141bf7e6bbe97f905cc6b2c17401f07f574350fe")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChatHospital")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChatHospital")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
