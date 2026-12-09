@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "X/wQr8JxeLY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\ClienteHospital.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marechavala\\.nuget\\packages\\microsoft.web.webview2\\1.0.4370.26\\microsoft.web.webview2.1.0.4370.26.nupkg.sha512",
+    "C:\\Users\\marechavala\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.10\\microsoft.netcore.app.runtime.win-x64.8.0.10.nupkg.sha512",
+    "C:\\Users\\marechavala\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.10\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.10.nupkg.sha512",
+    "C:\\Users\\marechavala\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.10\\microsoft.aspnetcore.app.runtime.win-x64.8.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

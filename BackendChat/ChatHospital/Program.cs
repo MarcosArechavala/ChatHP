@@ -4,7 +4,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 builder.Services.AddSignalR(); // 1. Agregamos SignalR
-
+builder.Services.AddScoped<ChatHospital.Services.AdService>();
 
 builder.Services.AddAuthentication(NegotiateDefaults.AuthenticationScheme)
     .AddNegotiate();
@@ -24,11 +24,21 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
-app.UseCors("CorsChat");
-app.UseAuthorization();
-app.MapControllers();
+// 1. Servir los archivos de Angular (wwwroot/index.html)
+app.UseDefaultFiles();
+app.UseStaticFiles();
 
-// 3. Definimos la ruta donde escuchar� el Hub
+app.UseCors("CorsChat");
+
+// 2. Autenticación y Autorización
+app.UseAuthentication();
+app.UseAuthorization();
+
+// 3. API y SignalR
+app.MapControllers();
 app.MapHub<ChatHub>("/chathub");
+
+// 4. Si recargan una ruta de Angular, devuelve index.html
+app.MapFallbackToFile("index.html");
 
 app.Run();

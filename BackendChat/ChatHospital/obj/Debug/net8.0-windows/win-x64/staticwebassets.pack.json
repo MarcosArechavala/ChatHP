@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\wwwroot\\index.csr.html",
+      "PackagePath": "staticwebassets\\index.csr.html"
+    },
+    {
+      "Id": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\wwwroot\\main-3P6FSXKT.js",
+      "PackagePath": "staticwebassets\\main-3P6FSXKT.js"
+    },
+    {
+      "Id": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\wwwroot\\styles-O5Y2A2F2.css",
+      "PackagePath": "staticwebassets\\styles-O5Y2A2F2.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-windows\\win-x64\\staticwebassets\\msbuild.ChatHospital.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-windows\\win-x64\\staticwebassets\\msbuild.build.ChatHospital.props",
+      "PackagePath": "build\\ChatHospital.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-windows\\win-x64\\staticwebassets\\msbuild.buildMultiTargeting.ChatHospital.props",
+      "PackagePath": "buildMultiTargeting\\ChatHospital.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-windows\\win-x64\\staticwebassets\\msbuild.buildTransitive.ChatHospital.props",
+      "PackagePath": "buildTransitive\\ChatHospital.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -3,6 +3,35 @@
   "WorkspaceRootPath": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{59BABDB2-BBB5-402A-AD63-FC615E240FE7}|..\\ClienteHospital\\ClienteHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\clientehospital\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59BABDB2-BBB5-402A-AD63-FC615E240FE7}|..\\ClienteHospital\\ClienteHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\clientehospital\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59BABDB2-BBB5-402A-AD63-FC615E240FE7}|..\\ClienteHospital\\ClienteHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\clientehospital\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59BABDB2-BBB5-402A-AD63-FC615E240FE7}|..\\ClienteHospital\\ClienteHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\clientehospital\\clientehospital.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59BABDB2-BBB5-402A-AD63-FC615E240FE7}|..\\ClienteHospital\\ClienteHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\clientehospital\\url.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59BABDB2-BBB5-402A-AD63-FC615E240FE7}|..\\ClienteHospital\\ClienteHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\clientehospital\\clientehospital.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59BABDB2-BBB5-402A-AD63-FC615E240FE7}|..\\ClienteHospital\\ClienteHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\clientehospital\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\bin\\Release\\net8.0-windows\\win-x64\\publish\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Release\\net8.0-windows\\win-x64\\publish\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\controllers\\mensajescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:controllers\\mensajescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,16 +40,24 @@
       "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\controllers\\directoriocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:controllers\\directoriocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\services\\adservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:services\\adservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\chathospital.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:chathospital.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{14B80374-E6A3-476B-A361-CDA81DAA91AE}|ChatHospital.csproj|c:\\users\\marechavala\\source\\repos\\chathospital\\backendchat\\chathospital\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -38,7 +75,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 844,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -51,19 +88,143 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "ClienteHospital",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\ClienteHospital.csproj",
+              "RelativeDocumentMoniker": "..\\ClienteHospital\\ClienteHospital.csproj",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\ClienteHospital.csproj",
+              "RelativeToolTip": "..\\ClienteHospital\\ClienteHospital.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T14:14:17.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "url.txt",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\url.txt",
+              "RelativeDocumentMoniker": "..\\ClienteHospital\\url.txt",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\url.txt",
+              "RelativeToolTip": "..\\ClienteHospital\\url.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-04T14:13:24.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "web.config",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\bin\\Release\\net8.0-windows\\win-x64\\publish\\web.config",
+              "RelativeDocumentMoniker": "bin\\Release\\net8.0-windows\\win-x64\\publish\\web.config",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\bin\\Release\\net8.0-windows\\win-x64\\publish\\web.config",
+              "RelativeToolTip": "bin\\Release\\net8.0-windows\\win-x64\\publish\\web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAChAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-25T13:46:04.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClienteHospital",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\ClienteHospital.csproj",
+              "RelativeDocumentMoniker": "..\\ClienteHospital\\ClienteHospital.csproj",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\ClienteHospital.csproj",
+              "RelativeToolTip": "..\\ClienteHospital\\ClienteHospital.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-24T15:14:34.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "..\\ClienteHospital\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\Form1.Designer.cs",
+              "RelativeToolTip": "..\\ClienteHospital\\Form1.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:01:52.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\ClienteHospital\\Form1.cs",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\Form1.cs",
+              "RelativeToolTip": "..\\ClienteHospital\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:33:13.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ClienteHospital\\Program.cs",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\Program.cs",
+              "RelativeToolTip": "..\\ClienteHospital\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:32:03.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\ClienteHospital\\Form1.cs",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\ClienteHospital\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:29:06.564Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdService.cs",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Services\\AdService.cs",
+              "RelativeDocumentMoniker": "Services\\AdService.cs",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Services\\AdService.cs",
+              "RelativeToolTip": "Services\\AdService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T14:59:27.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DirectorioController.cs",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Controllers\\DirectorioController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DirectorioController.cs",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Controllers\\DirectorioController.cs",
+              "RelativeToolTip": "Controllers\\DirectorioController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T12:29:50.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",
               "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Properties\\launchSettings.json",
               "RelativeToolTip": "Properties\\launchSettings.json",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwCEAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-19T12:36:01.708Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T12:36:01.708Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 16,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\appsettings.Development.json",
               "RelativeDocumentMoniker": "appsettings.Development.json",
@@ -71,25 +232,23 @@
               "RelativeToolTip": "appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-13T14:32:57.316Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T14:32:57.316Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 9,
               "Title": "MensajesController.cs",
               "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Controllers\\MensajesController.cs",
               "RelativeDocumentMoniker": "Controllers\\MensajesController.cs",
               "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Controllers\\MensajesController.cs",
               "RelativeToolTip": "Controllers\\MensajesController.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAwwBYAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowE4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T13:46:27.011Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T13:46:27.011Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 17,
               "Title": "ChatHospital.http",
               "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\ChatHospital.http",
               "RelativeDocumentMoniker": "ChatHospital.http",
@@ -97,46 +256,55 @@
               "RelativeToolTip": "ChatHospital.http",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2026-11-11T14:35:49.653Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-11T14:35:49.653Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "chat.cs",
               "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\chat.cs",
               "RelativeDocumentMoniker": "chat.cs",
               "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\chat.cs",
               "RelativeToolTip": "chat.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwJMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T12:58:20.954Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-11T12:58:20.954Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-11T12:55:20.352Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 12,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T12:54:02.544Z",
+              "WhenOpened": "2026-11-11T12:54:02.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-11T12:55:20.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChatHospital.csproj",
+              "DocumentMoniker": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\ChatHospital.csproj",
+              "RelativeDocumentMoniker": "ChatHospital.csproj",
+              "ToolTip": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ChatHospital\\ChatHospital.csproj",
+              "RelativeToolTip": "ChatHospital.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-20T13:41:48.901Z",
               "EditorCaption": ""
             }
           ]

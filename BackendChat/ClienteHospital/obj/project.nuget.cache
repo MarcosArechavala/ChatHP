@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "zDfC07dbyDQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\marechavala\\source\\repos\\ChatHospital\\BackendChat\\ClienteHospital\\ClienteHospital.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marechavala\\.nuget\\packages\\microsoft.web.webview2\\1.0.4370.26\\microsoft.web.webview2.1.0.4370.26.nupkg.sha512"
+  ],
+  "logs": []
+}
